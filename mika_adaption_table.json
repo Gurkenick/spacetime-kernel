@@ -1,0 +1,26 @@
+{
+  "nvme_ssd": {
+    "bandbreite_mbs": 3500.0,
+    "alpha_sync": 1.0,
+    "shred_faktor": 1,
+    "modus": "DIRECT_ZERO_COPY"
+  },
+  "cuda_gpu": {
+    "bandbreite_mbs": 2800.0,
+    "alpha_sync": 1.0,
+    "shred_faktor": 1,
+    "modus": "DIRECT_VRAM_POOL"
+  },
+  "intel_wifi6": {
+    "bandbreite_mbs": 66.75,
+    "alpha_sync": 0.0625,
+    "shred_faktor": 16,
+    "modus": "EXTREME_2D_HORIZON_SHRED"
+  },
+  "bluetooth_le": {
+    "bandbreite_mbs": 2.1,
+    "alpha_sync": 0.001,
+    "shred_faktor": 955,
+    "modus": "EXTREME_2D_HORIZON_SHRED"
+  }
+}
