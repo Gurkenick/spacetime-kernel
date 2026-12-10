@@ -30,3 +30,16 @@
 ## 5. Holografische Dimensionsreduktion (3D $\to$ 2D)
 - **3D-Volumen-Skala (1m-Kugel):** `9.921e+104` Planck-Volumina
 - **2D-Horizont-Fläche:** `1.203e+70` Planck-Flächen (Reduktionsfaktor: `1.212e-35`)
+
+---
+
+## 6. Monte-Carlo-Massensimulation (10.000.000 Zufalls-Szenarien)
+
+*Durchgeführt von **MikaMonteCarloWorker** über die C++ OpenMP-Bibliothek (`libspacetime.so`)*
+
+- **Stichprobenumfang:** `10.000.000` zufällige 3D-Raumzeit-Kombinationen ($M \in [10^{10}, 10^{31}]\,\text{kg}$, $v$ bis $0,95\,c$)
+- **C++ Kernel-Rechenzeit:** `64.04 ms` (**156.14 Mio. Knoten/s**)
+- **Numerische Stabilität (`NaN`/`Inf`):** `0` Fehler (**100 % stabil**)
+- **Ereignishorizont-Übergänge ($\alpha \to 0$):** `0` Treffer (sauber auf 2D-Horizont abgebildet)
+- **Mittlere relative Abweichung (Faktorisierung vs. Kopplung):** `9.661e-07`
+- **2D-Horizont-Prüfsumme:** `0x9790466765d45cf1`
